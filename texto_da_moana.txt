@@ -1,0 +1,13 @@
+*letras*
+PP Pangaia(titulo principal)
+Oswald(subtitulo)
+Margesh(texto)
+
+*paleta de cores*
+azul turquesa RGB  15 128 168
+verde ciano RGB 48 202 174
+Vermelho RGB 196 64 52
+Laranja Claro RGB 228 175 131
+Amarelo Claro RGB 238 231 187
+Verde claro RGB 196 221 215
+VERDE Escuro (musgo) RGB 59 9428
