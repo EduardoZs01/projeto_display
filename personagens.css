@@ -28,7 +28,7 @@ body{
     display: flex; /* ativando o display,
     ativa o display do tipo flexbox, deixando  
     a vida mais facil*/
-    flex-wrap: wrap;/*permite quebrar a linha se nao tiver espaço suficiente*/
+    /*permite quebrar a linha se nao tiver espaço suficiente*/
     gap: 30px;/*espaçamento entre os cards*/
     /* centraliza os cards no eixo principal*/
     justify-content: center;
