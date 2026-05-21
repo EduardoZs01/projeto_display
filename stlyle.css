@@ -1,110 +1,125 @@
 @import url('https://fonts.cdnfonts.com/css/oswald-4');
 @import url('https://fonts.cdnfonts.com/css/pp-pangaia');
 @import url('https://fonts.googleapis.com/css2?family=Bruno+Ace+SC&family=Oswald:wght@200..700&display=swap');
-*{/*seleciona todo o conteudo*/
-box-sizing: border-box;
-margin: 0%;
-padding: 0%;
+* {
+    /*seleciona todo o conteudo*/
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
 }
 /*mudar as caracteristicas de todo contudo para o centro */
-body{/*mudando a cor e deixando tudo no centro*/
+body {
+    /*mudando a cor e deixando tudo no centro*/
     text-align: center;
     background-color: rgb(55, 56, 56);
+    box-shadow: 14px 14px 58px 16px #250fd2 inset;
 }
-header{ /*mudando a cor do fundo e o espaçamento dos links*/
-    background-color: rgb(32, 32, 32) ;
+header {
+    /*mudando a cor do fundo e o espaçamento dos links*/
+    background-color: rgb(32, 32, 32);
     color: rgb(6, 117, 245);
-    padding: 20px;/*espaçamemto interno */
+    padding: 20px;
+    /*espaçamemto interno */
     font-family: 'Oswald', sans-serif;
     font-family: 'Oswald Regular', sans-serif;
     font-family: 'Oswald Stencil', sans-serif;
 }
-nav a{/*mudando a margin e a cor*/
-    color:rgb(15, 128, 168) ;
+nav a {
+    /*mudando a margin e a cor*/
+    color: rgb(15, 128, 168);
     text-decoration: none;
     display: inline-block;
     margin: 10px;
     padding: 10px 20px;
-    background-color:  rgb(32, 32, 32);
+    background-color: rgb(32, 32, 32);
     border-radius: 10px;
-    
+
 }
-nav a:hover{
+nav a:hover {
     background-color: rgba(10, 111, 148, 0.479);
 }
-.card{
+.card {
     display: inline-block;
     width: 250px;
     margin: 15px;
     padding: 10px;
-    background-color:rgb(66, 159, 187);
+    background-color: rgb(66, 159, 187);
     border-radius: 10px;
 }
-.card img{
+.card img {
     width: 100%;
     height: 200px;
     border-radius: 30px;
     flex-wrap: wrap;
-} 
-#personagens h2{
+}
+#personagens h2 {
     color: aliceblue;
     font-family: 'Oswald', sans-serif;
     font-family: 'Oswald Regular', sans-serif;
     font-family: 'Oswald Stencil', sans-serif;
 }
-#personagens{
+#personagens {
     background-image: url(imagens/banner_valorant.jpg);
 
 }
-p{
+p {
     font-family: "Bruno Ace SC", sans-serif;
     font-weight: 400;
     font-style: normal;
 
 }
-.card:hover{
-    transform:translateY(-10px);
+.card:hover {
+    transform: translateY(-10px);
     transition: 0.5s;
 }
-.card-mapas img{
+.card-mapas img {
     width: 400px;
-    background-color: rgba(  66, 159, 187 );
+    background-color: rgba(66, 159, 187);
     border-radius: 30px;
-   
+
 }
-.card-mapas{
+.card-mapas {
     display: inline-block;
-    
+
     color: aliceblue;
     font-family: 'Oswald', sans-serif;
     font-family: 'Oswald Regular', sans-serif;
     font-family: 'Oswald Stencil', sans-serif;
-    background-color: rgb(125, 179, 196) ;
+    background-color: rgb(125, 179, 196);
     border-radius: 30px;
     margin-top: 20px;
     gap: 40px;
     height: 300px;
     flex-wrap: wrap;
 }
-#mapas h2{
+#mapas h2 {
     color: aliceblue;
     font-family: 'Oswald', sans-serif;
     font-family: 'Oswald Regular', sans-serif;
     font-family: 'Oswald Stencil', sans-serif;
 }
-footer{
+footer {
     background-color: black;
     color: aliceblue;
     font-family: 'Oswald', sans-serif;
     font-family: 'Oswald Regular', sans-serif;
     font-family: 'Oswald Stencil', sans-serif;
 }
-.card-mapas:hover{
-    transform:translateY(-15px);
+.card-mapas:hover {
+    transform: translateY(-15px);
     transition: 0.5s;
 }
-
-
+.logo_header {
+    margin-right: 300000px;
+}
+footer {
+    color: blue;
+    font-size: 25px;
+    transition: 0.5s;
+}
+footer:hover {
+    color: rgb(61, 8, 255);
+    box-shadow: 0 0 35px rgb(55, 0, 255);
+}
 /*background-size: mexe no tamanho do plano de fundo/imagem | cover = esticar a imagem | contain = mantem o tamanho original | background-repeat: tira a repetição ou coloca a repetição| no-repeat = impede que a imagem repita  
 background-position: altera a repetição da minha imagem | left, right, center */
-
